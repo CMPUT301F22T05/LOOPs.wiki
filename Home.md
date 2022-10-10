@@ -6,3 +6,4 @@ Welcome to the LOOPs wiki!
 # CRC cards
 
 # Tool use
+* Figma
