@@ -2,7 +2,8 @@ Welcome to the LOOPs wiki!
 # Product Backlog
 * [backlog](https://github.com/orgs/CMPUT301F22T05/projects/1/views/1)
 # User Interface Mockups and Storyboard Sequences
-* [user interface](https://www.figma.com/file/64BVYXNa9rFsXbL8RBsScQ/CMPUT301_UImockup?node-id=0%3A1)
+* Ingredient Storage
+<img width="3563" alt="301_UImockup_flow" src="https://user-images.githubusercontent.com/71548859/195493354-7e38e97a-bb80-48de-bdeb-760cc9736888.png">
 
 # CRC cards
 
