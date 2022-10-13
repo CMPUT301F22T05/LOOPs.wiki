@@ -9,3 +9,4 @@ Welcome to the LOOPs wiki!
 
 # Tool use
 * Figma
+* Discord
