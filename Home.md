@@ -17,13 +17,14 @@ The following is the overview of UI mockups & Storyboard Sequence; please open t
 # Object-Oriented Analysis
 CRC cards:
 
-<img width="640" alt="CRC Cards-1" src="https://user-images.githubusercontent.com/97500623/195890868-acef5b7a-3fff-4ed8-a282-5770e6555947.png">
-<img width ="640" alt="CRC Cards-2" src="https://user-images.githubusercontent.com/97500623/195890900-7cc5d641-8996-46d2-91dd-917f953d6d7c.png">
-<img width ="640" alt="CRC Cards-3" src="https://user-images.githubusercontent.com/97500623/195890913-fe513eee-ee0a-4949-8961-a02f333005c9.png">
-<img width ="640" alt="CRC Cards-4" src="https://user-images.githubusercontent.com/97500623/195890975-2ab4d2cd-bbea-44c5-b0a8-24e7bec3e5b5.png">
-<img width ="640" alt="CRC Cards-5" src="https://user-images.githubusercontent.com/97500623/195890986-7429e7a1-eab2-48a1-9e0e-1c745c81917f.png">
-<img width ="640" alt="CRC Cards-6" src="https://user-images.githubusercontent.com/97500623/195890996-b4c89fc1-25aa-45bd-be4a-9fd1404f60d3.png">
-<img width ="640" alt="CRC Cards-7" src="https://user-images.githubusercontent.com/97500623/195891008-35968114-d681-4654-b7f5-dfbfa0475d05.png">
+![CMPUT 301 - CRC Cards-1](https://user-images.githubusercontent.com/97500623/195894133-d6545782-0500-46da-aa61-ab09c64dea38.png)
+![CMPUT 301 - CRC Cards-2](https://user-images.githubusercontent.com/97500623/195894146-bf8f1543-d63c-4fa0-9d5c-43f3fd3623eb.png)
+![CMPUT 301 - CRC Cards-3](https://user-images.githubusercontent.com/97500623/195894151-c0ae3453-5981-4fbc-b7f6-cb6803fac3c6.png)
+![CMPUT 301 - CRC Cards-4](https://user-images.githubusercontent.com/97500623/195894159-59d22c33-8f57-4f3c-ad62-b3db85f6bc6f.png)
+![CMPUT 301 - CRC Cards-5](https://user-images.githubusercontent.com/97500623/195894172-7c679db7-823d-4e7e-9ffe-9768ab63647e.png)
+![CMPUT 301 - CRC Cards-6](https://user-images.githubusercontent.com/97500623/195894274-7d98fa32-6448-49c1-ac83-0a6b2f275a2d.png)
+![CMPUT 301 - CRC Cards-7](https://user-images.githubusercontent.com/97500623/195894298-dbf0fa1f-fc5e-419a-ab63-357b3fed3e00.png)
+
 
 
 
