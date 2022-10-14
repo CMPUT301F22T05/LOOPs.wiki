@@ -17,6 +17,7 @@ The following is the overview of UI mockups & Storyboard Sequence; please open t
 
 # Object-Oriented Analysis
 CRC cards:
+
 <img width="469" alt="Screen Shot 2022-10-13 at 10 48 18 PM" src="https://user-images.githubusercontent.com/71548859/195764701-d3224f77-c21e-4679-9db6-45475ecc03b8.png">
 <img width="476" alt="Screen Shot 2022-10-13 at 10 48 39 PM" src="https://user-images.githubusercontent.com/71548859/195764736-0c66e0ca-edfe-4f26-aa79-586937244008.png">
 <img width="469" alt="Screen Shot 2022-10-13 at 10 49 17 PM" src="https://user-images.githubusercontent.com/71548859/195764804-db3fd865-61fb-408b-a1f4-6b1929ac585a.png">
