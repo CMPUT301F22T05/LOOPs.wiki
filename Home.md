@@ -1,4 +1,13 @@
 Welcome to the LOOPs wiki!
+# Team Members
+|Name   |ccid   |Username   |
+|---|---|---|
+|Charles   |   |   |
+|Hengshuo  |hengshuo   |FelixHSS   |
+|Jade   |   |   |
+|Jianxi   |   |   |
+|Pi   |   |   |
+|Scott   |   |   |
 # Product Backlog
 * [backlog](https://github.com/orgs/CMPUT301F22T05/projects/1/views/1)
 # User Interface Mockups and Storyboard Sequences
