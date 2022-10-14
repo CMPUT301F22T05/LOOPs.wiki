@@ -17,6 +17,7 @@ Welcome to the LOOPs wiki!
 # CRC cards
 
 # Tool use
+* Google Doc
 * Figma
 * Figjam
 * Discord
