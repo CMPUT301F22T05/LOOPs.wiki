@@ -6,7 +6,7 @@ Welcome to the LOOPs wiki!
 |Hengshuo  |hengshuo   |FelixHSS   |
 |Jade   |   |   |
 |Jianxi   |   |   |
-|Pi   |   |   |
+|Pi   |zhi1   |PAULbigBA   |
 |Scott   |   |   |
 # Product Backlog
 * [backlog](https://github.com/orgs/CMPUT301F22T05/projects/1/views/1)
