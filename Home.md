@@ -14,7 +14,7 @@ Welcome to the LOOPs wiki!
 * Ingredient Storage
 <img width="3563" alt="301_UImockup_flow" src="https://user-images.githubusercontent.com/71548859/195493354-7e38e97a-bb80-48de-bdeb-760cc9736888.png">
 
-# CRC cards
+# Object-Oriented Analysis
 
 # Tool use
 * CRC Card Maker
