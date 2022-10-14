@@ -17,13 +17,13 @@ The following is the overview of UI mockups & Storyboard Sequence; please open t
 # Object-Oriented Analysis
 CRC cards:
 
-![CMPUT 301 - CRC Cards-1](https://user-images.githubusercontent.com/97500623/195890868-acef5b7a-3fff-4ed8-a282-5770e6555947.png)
-![CMPUT 301 - CRC Cards-2](https://user-images.githubusercontent.com/97500623/195890900-7cc5d641-8996-46d2-91dd-917f953d6d7c.png)
-![CMPUT 301 - CRC Cards-3](https://user-images.githubusercontent.com/97500623/195890913-fe513eee-ee0a-4949-8961-a02f333005c9.png)
-![CMPUT 301 - CRC Cards-4](https://user-images.githubusercontent.com/97500623/195890975-2ab4d2cd-bbea-44c5-b0a8-24e7bec3e5b5.png)
-![CMPUT 301 - CRC Cards-5](https://user-images.githubusercontent.com/97500623/195890986-7429e7a1-eab2-48a1-9e0e-1c745c81917f.png)
-![CMPUT 301 - CRC Cards-6](https://user-images.githubusercontent.com/97500623/195890996-b4c89fc1-25aa-45bd-be4a-9fd1404f60d3.png)
-![CMPUT 301 - CRC Cards-7](https://user-images.githubusercontent.com/97500623/195891008-35968114-d681-4654-b7f5-dfbfa0475d05.png)
+<img width="640" alt="CRC Cards-1" src="https://user-images.githubusercontent.com/97500623/195890868-acef5b7a-3fff-4ed8-a282-5770e6555947.png">
+<img width ="640" alt="CRC Cards-2" src="https://user-images.githubusercontent.com/97500623/195890900-7cc5d641-8996-46d2-91dd-917f953d6d7c.png">
+<img width ="640" alt="CRC Cards-3" src="https://user-images.githubusercontent.com/97500623/195890913-fe513eee-ee0a-4949-8961-a02f333005c9.png">
+<img width ="640" alt="CRC Cards-4" src="https://user-images.githubusercontent.com/97500623/195890975-2ab4d2cd-bbea-44c5-b0a8-24e7bec3e5b5.png">
+<img width ="640" alt="CRC Cards-5" src="https://user-images.githubusercontent.com/97500623/195890986-7429e7a1-eab2-48a1-9e0e-1c745c81917f.png">
+<img width ="640" alt="CRC Cards-6" src="https://user-images.githubusercontent.com/97500623/195890996-b4c89fc1-25aa-45bd-be4a-9fd1404f60d3.png">
+<img width ="640" alt="CRC Cards-7" src="https://user-images.githubusercontent.com/97500623/195891008-35968114-d681-4654-b7f5-dfbfa0475d05.png">
 
 
 
