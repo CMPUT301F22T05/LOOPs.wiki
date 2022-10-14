@@ -7,7 +7,7 @@ Welcome to the LOOPs wiki!
 |Jade   |   |   |
 |Jianxi   |jianxi1   |CoasterJX   |
 |Pi   |zhi1   |PAULbigBA   |
-|Scott   |   |   |
+|Scott   | shur1  | shur1-uofa  |
 # Product Backlog
 * [backlog](https://github.com/orgs/CMPUT301F22T05/projects/1/views/1)
 # User Interface Mockups and Storyboard Sequences
