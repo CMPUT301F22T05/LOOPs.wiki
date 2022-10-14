@@ -4,7 +4,7 @@ Welcome to the LOOPs wiki!
 |---|---|---|
 |Charles   |ckperez   |CKP3operator   |
 |Hengshuo  |hengshuo   |FelixHSS   |
-|Jade   |   |   |
+|Jade   |jademj13   |JadeMJ   |
 |Jianxi   |jianxi1   |CoasterJX   |
 |Pi   |zhi1   |PAULbigBA   |
 |Scott   | shur1  | shur1-uofa  |
