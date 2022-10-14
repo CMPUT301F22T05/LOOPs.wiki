@@ -17,13 +17,15 @@ The following is the overview of UI mockups & Storyboard Sequence; please open t
 # Object-Oriented Analysis
 CRC cards:
 
-<img width="469" alt="Screen Shot 2022-10-13 at 10 48 18 PM" src="https://user-images.githubusercontent.com/71548859/195764701-d3224f77-c21e-4679-9db6-45475ecc03b8.png">
-<img width="476" alt="Screen Shot 2022-10-13 at 10 48 39 PM" src="https://user-images.githubusercontent.com/71548859/195764736-0c66e0ca-edfe-4f26-aa79-586937244008.png">
-<img width="469" alt="Screen Shot 2022-10-13 at 10 49 17 PM" src="https://user-images.githubusercontent.com/71548859/195764804-db3fd865-61fb-408b-a1f4-6b1929ac585a.png">
-<img width="464" alt="Screen Shot 2022-10-13 at 10 49 44 PM" src="https://user-images.githubusercontent.com/71548859/195764847-5db63fcf-ac76-4baa-84fa-f9f81276e15d.png">
-<img width="464" alt="Screen Shot 2022-10-13 at 10 49 58 PM" src="https://user-images.githubusercontent.com/71548859/195764869-4df25d2a-2e7a-4fe4-9912-72079e110b1f.png">
-<img width="466" alt="Screen Shot 2022-10-13 at 10 50 16 PM" src="https://user-images.githubusercontent.com/71548859/195764902-a86ff225-6844-4219-b53d-76a07888013f.png">
-<img width="465" alt="Screen Shot 2022-10-13 at 10 50 27 PM" src="https://user-images.githubusercontent.com/71548859/195764924-8b02526a-6556-42a9-8838-3dae4d4b9fae.png">
+![CMPUT 301 - CRC Cards-1](https://user-images.githubusercontent.com/97500623/195890868-acef5b7a-3fff-4ed8-a282-5770e6555947.png)
+![CMPUT 301 - CRC Cards-2](https://user-images.githubusercontent.com/97500623/195890900-7cc5d641-8996-46d2-91dd-917f953d6d7c.png)
+![CMPUT 301 - CRC Cards-3](https://user-images.githubusercontent.com/97500623/195890913-fe513eee-ee0a-4949-8961-a02f333005c9.png)
+![CMPUT 301 - CRC Cards-4](https://user-images.githubusercontent.com/97500623/195890975-2ab4d2cd-bbea-44c5-b0a8-24e7bec3e5b5.png)
+![CMPUT 301 - CRC Cards-5](https://user-images.githubusercontent.com/97500623/195890986-7429e7a1-eab2-48a1-9e0e-1c745c81917f.png)
+![CMPUT 301 - CRC Cards-6](https://user-images.githubusercontent.com/97500623/195890996-b4c89fc1-25aa-45bd-be4a-9fd1404f60d3.png)
+![CMPUT 301 - CRC Cards-7](https://user-images.githubusercontent.com/97500623/195891008-35968114-d681-4654-b7f5-dfbfa0475d05.png)
+
+
 
 # Tool use
 * CRC Card Maker
