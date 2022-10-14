@@ -2,7 +2,7 @@ Welcome to the LOOPs wiki!
 # Team Members
 |Name   |ccid   |Username   |
 |---|---|---|
-|Charles   |   |   |
+|Charles   |ckperez   |CKP3operator   |
 |Hengshuo  |hengshuo   |FelixHSS   |
 |Jade   |   |   |
 |Jianxi   |jianxi1   |CoasterJX   |
