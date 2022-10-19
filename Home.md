@@ -7,7 +7,7 @@ LOOps is the project name for our meal-planning android app. This wiki will allo
 |---|---|---|
 |Charles   |ckperez   |CKP3operator   |
 |Hengshuo  |hengshuo   |FelixHSS   |
-|Jade   |moorejac   |jademj13   |
+|Jade   |moorejac   |jademj13   | Jade is a fourth-year computer engineering student.
 |Jianxi   |jianxi1   |CoasterJX   |
 |Pi   |zhi1   |PAULbigBA   |
 |Scott   | shur1  | shur1-uofa  |
