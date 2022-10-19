@@ -34,4 +34,5 @@ CRC cards:
 * Adobe
 * Figma
 * Figjam
+* Cacoo
 * Discord
