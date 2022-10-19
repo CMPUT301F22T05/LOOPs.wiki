@@ -1,4 +1,4 @@
-Welcome to the **L**avish **O**bject **O**rientated **P**rogrammed **s**oftware (LOOPs) wiki!
+Welcome to the **L**avish **O**bject **O**rientated **P**rogramming **s**oftware (LOOPs) wiki!
 
 LOOps is the project name for our meal-planning android app. This wiki will allow you to get familiar with our app and follow the development process.
 
