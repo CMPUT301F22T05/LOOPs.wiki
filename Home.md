@@ -28,6 +28,7 @@ CRC cards:
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/FeatureController%20(Abstract).png)
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/Ingredient.png)
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/IngredientCollection.png)
+![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/IngredientCollectionView.png)
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/IngredientController%20(Inherits%20from%20FetureController).png)
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/IngredientForm.png)
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/IngredientView.png)
