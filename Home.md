@@ -36,6 +36,7 @@ CRC cards:
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/Meal.png)
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/MealCollection.png)
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/MealCollectionForm.png)
+![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/MealCollectionView.png)
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/MealController.png)
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/MealIngredient.png)
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/MealPlanner.png)
