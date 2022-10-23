@@ -18,7 +18,7 @@ The following is the overview of UI mockups & Storyboard Sequence; please open t
 <img width="3555" alt="301_UImockup" src="https://user-images.githubusercontent.com/71548859/195759094-ba347f9f-600c-4d57-99c4-f10cbbe27ea6.png">
 
 # Object-Oriented Analysis
-CRC cards:
+## CRC cards
 
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/AddIngredientForm.png)
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/AddRecipeForm.png)
