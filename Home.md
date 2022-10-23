@@ -53,7 +53,8 @@ CRC cards:
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/ShoppingListView.png)
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/User.png)
 
-
+## UML Diagram
+### Half-way: Ingredient Storage & Recipe
 
 
 
