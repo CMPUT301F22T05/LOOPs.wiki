@@ -55,7 +55,7 @@ The following is the overview of UI mockups & Storyboard Sequence; please open t
 
 ## UML Diagram
 ### Half-way: Ingredient Storage & Recipe
-
+![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/UML_images/UML_ingredient_recipe.png)
 
 
 
