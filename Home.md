@@ -75,3 +75,4 @@ The following is the overview of UI mockups & Storyboard Sequence; please open t
 * Figjam
 * Cacoo
 * Discord
+* FireStore database
