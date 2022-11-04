@@ -48,8 +48,7 @@ The following is the overview of UI mockups & Storyboard Sequence; please open t
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/User.png)
 
 ## UML Diagram
-### Half-way: Ingredient Storage & Recipe
-![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/UML_images/UML-complete.png)
+![UML v3](https://user-images.githubusercontent.com/97261326/200075031-67d730d9-b29a-4b82-a785-cd154830fee1.png)
 
 
 
