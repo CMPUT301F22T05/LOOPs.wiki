@@ -49,7 +49,8 @@ The following is the overview of UI mockups & Storyboard Sequence; please open t
 
 ## UML Diagram
 ![UML v3](https://user-images.githubusercontent.com/97261326/200075031-67d730d9-b29a-4b82-a785-cd154830fee1.png)
-
+Grey classes are model classes.
+Yellow classes are controller classes, it interacts with the database.
 
 
 
