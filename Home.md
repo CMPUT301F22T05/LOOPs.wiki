@@ -48,7 +48,7 @@ The following is the overview of UI mockups & Storyboard Sequence; please open t
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/User.png)
 
 ## UML Diagram
-![UML v3](https://user-images.githubusercontent.com/97261326/200080319-d03a4ed7-2163-4ab4-8c73-89f623d4510a.png)
+![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/UML_images/UML-v4.png)
 Grey classes are model classes.
 Yellow classes are controller classes, it interacts with the database.
 
