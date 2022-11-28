@@ -48,7 +48,7 @@ The following is the overview of UI mockups & Storyboard Sequence; please open t
 ![](https://github.com/CMPUT301F22T05/LOOPs/blob/main/doc/CRC_images/CRC's%20Higher%20Res/User.png)
 
 ## UML Diagram
-![UML-v4](https://user-images.githubusercontent.com/71548859/204210080-b65681b7-0b33-494d-a59b-d95a99ef7372.png)
+![UML-v4 1](https://user-images.githubusercontent.com/97261326/204361774-57ebb008-bcac-4c7b-ac1a-88d74eb1ccb9.png)
 Grey classes are model classes.
 Light yellow classes are fragment classes.
 Orange classes are fragment classes that interact with the database
