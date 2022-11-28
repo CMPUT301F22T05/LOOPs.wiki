@@ -50,7 +50,8 @@ The following is the overview of UI mockups & Storyboard Sequence; please open t
 ## UML Diagram
 ![UML-v4](https://user-images.githubusercontent.com/71548859/204210080-b65681b7-0b33-494d-a59b-d95a99ef7372.png)
 Grey classes are model classes.
-Yellow classes are controller classes, it interacts with the database.
+Light yellow classes are fragment classes.
+Orange classes are fragment classes that interact with the database
 
 
 
